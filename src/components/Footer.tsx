@@ -95,7 +95,7 @@ export default function Footer() {
               rights reserved.
             </p>
             <p className="text-xs text-slate-light/60">
-              Powered by Power Digital Media LLC
+              Designed &amp; Engineered by <a href="https://powerdigitalmedia.org" target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">Power Digital Media</a>
             </p>
           </div>
         </div>
